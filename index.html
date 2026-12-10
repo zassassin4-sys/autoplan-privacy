@@ -35,7 +35,7 @@
 <div class="wrap">
   <header>
     <h1>AutoPlan 개인정보 처리방침</h1>
-    <p>시행일: 2026년 12월 9일 · 앱 이름: AutoPlan · 패키지: com.pickle.autocalendar</p>
+    <p>시행일: 2026년 12월 10일 · 앱 이름: AutoPlan · 패키지: com.pickle.autocalendar</p>
     <p>문의: zassassin4@gmail.com</p>
   </header>
 
@@ -44,7 +44,7 @@
     <ul>
       <li>AutoPlan은 폰으로 오는 알림(카카오톡·문자·WhatsApp·Telegram·LINE·Slack·Discord)에서 일정을 찾아 폰의 캘린더에 넣어 주는 앱입니다.</li>
       <li>알림 본문은 일정을 뽑아내는 목적에만 쓰고, <strong>저장하지 않습니다.</strong></li>
-      <li>일정 추출을 위해 알림 본문이 AI(Google Gemini)로 전송됩니다. 서버 주소가 설정돼 있으면 운영 서버(Cloudflare Workers)를 거쳐 전송되고, 서버는 본문을 저장하지 않습니다.</li>
+      <li>일정 추출을 위해 알림 본문이 AI(Google Gemini)로 전송됩니다. 운영 서버(Cloudflare Workers)를 거쳐 전송되고, 서버는 본문을 저장하지 않습니다.</li>
       <li>캘린더 내용은 폰 안에서만 읽고 씁니다. 외부로 보내지 않습니다.</li>
       <li>광고는 Google AdMob으로 표시되며, 광고 식별자 등은 Google의 정책에 따라 처리됩니다.</li>
     </ul>
@@ -73,7 +73,6 @@
       <tr><td>Google AdMob</td><td>광고 식별자, 기기 정보, 앱 사용 정보</td><td>광고 표시·측정</td><td>광고 게재</td></tr>
     </table>
     <ul>
-      <li>앱에 본인의 Gemini API 키를 넣은 경우, 알림 본문은 기기에서 Google Gemini로 직접 전송되며 운영 서버를 거치지 않습니다.</li>
       <li>각 사의 처리 방침: Google <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, Cloudflare <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></li>
     </ul>
 
@@ -83,7 +82,7 @@
       <li><strong>최근 기록 삭제</strong>: 기록마다 "지우기", 또는 앱 데이터 삭제.</li>
       <li><strong>권한 철회</strong>: Android 설정 → 앱 → AutoPlan → 권한.</li>
       <li><strong>설치 ID 초기화</strong>: 앱 데이터 삭제(설정 → 앱 → 저장공간 → 데이터 삭제).</li>
-      <li><strong>서버 사용 중단</strong>: 앱의 서버 URL을 비우면 서버로 아무것도 보내지 않습니다.</li>
+      <li><strong>알림 감시 중단</strong>: 메시지 자동 감시를 끄면 새 알림은 읽지도 보내지도 않습니다.</li>
     </ul>
 
     <h2>5. 보관 기간</h2>
@@ -107,7 +106,7 @@
     <ul>
       <li>모든 통신은 HTTPS입니다.</li>
       <li>운영 서버의 Gemini 키·서명 키는 서버 시크릿으로만 보관하며 앱에 포함하지 않습니다.</li>
-      <li>사용자가 입력한 자기 Gemini 키는 기기 앱 저장소에만 보관합니다.</li>
+      <li>앱은 Gemini API 키를 받지도 저장하지도 않습니다(키를 넣는 화면이 없습니다).</li>
     </ul>
 
     <h2>9. 변경 고지</h2>
@@ -119,7 +118,7 @@
     <div class="divider"></div>
 
     <h2 style="margin-top:0">AutoPlan Privacy Policy (English)</h2>
-    <p class="sub">Effective: December 9, 2026 · App: AutoPlan · Package: com.pickle.autocalendar · Contact: zassassin4@gmail.com</p>
+    <p class="sub">Effective: December 10, 2026 · App: AutoPlan · Package: com.pickle.autocalendar · Contact: zassassin4@gmail.com</p>
 
     <h3>What the app does</h3>
     <p>AutoPlan reads notifications from the messaging apps you choose (KakaoTalk, SMS, WhatsApp, Telegram, LINE, Slack, Discord), extracts calendar events from them, and adds those events to your phone's calendar.</p>
@@ -140,10 +139,8 @@
       <li>Cloudflare (Workers/KV): anonymous install ID and usage counters — for the relay service.</li>
       <li>Google AdMob: advertising identifier and device/app information — to show and measure ads.</li>
     </ul>
-    <p>If you use your own Gemini API key, notification text goes directly from your phone to Google and never touches our server.</p>
-
     <h3>Your choices</h3>
-    <p>Turn notification watching off (globally or per app), delete activity entries, revoke permissions in Android settings, clear app data to reset the install ID, or leave the server URL empty to use only your own key.</p>
+    <p>Turn notification watching off (globally or per app), delete activity entries, revoke permissions in Android settings, or clear app data to reset the install ID.</p>
 
     <h3>Retention</h3>
     <p>Device records stay until you delete them or uninstall the app. Server counters are deleted automatically as described above. Notification text is never stored on the server.</p>
